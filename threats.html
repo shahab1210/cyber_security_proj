@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Learn about cyber threats – phishing, malware, ransomware, social engineering, and password attacks. CyberShield threat awareness guide." />
+  <title>Cyber Threat Awareness – CyberShield</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo"><span class="logo-icon">⬡</span><span class="logo-text">Cyber<span class="accent">Shield</span></span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="threats.html" class="nav-link">Threats</a></li>
+        <li><a href="tools.html" class="nav-link">Tools</a></li>
+        <li><a href="password.html" class="nav-link">Password</a></li>
+        <li><a href="quiz.html" class="nav-link">Quiz</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero-breadcrumb"><a href="index.html">Home</a> / Threats</div>
+      <div class="page-tag">MODULE 02</div>
+      <h1 class="page-hero-title">Cyber <span class="gradient-text">Threat</span> Awareness</h1>
+      <p class="page-hero-desc">Know your enemy. Understanding these attack vectors is the first and most critical line of defense against cyber crime.</p>
+    </div>
+  </section>
+
+  <!-- THREATS CONTENT -->
+  <section class="section" id="threats">
+    <div class="container">
+      <div class="threats-grid">
+
+        <div class="threat-card" id="threat-phishing">
+          <div class="threat-icon">🎣</div>
+          <div class="threat-badge">HIGH RISK</div>
+          <h3>Phishing</h3>
+          <p>Deceptive emails, messages, or websites that trick users into revealing sensitive information like passwords, credit card numbers, or personal data.</p>
+          <ul class="threat-tips">
+            <li>Verify the sender's email address carefully</li>
+            <li>Never click unverified or shortened links</li>
+            <li>Use anti-phishing browser extensions</li>
+            <li>Enable email spam filters</li>
+          </ul>
+        </div>
+
+        <div class="threat-card featured" id="threat-malware">
+          <div class="threat-icon">🦠</div>
+          <div class="threat-badge" style="background:rgba(239,68,68,0.25);color:#f87171;border-color:rgba(239,68,68,0.4)">CRITICAL</div>
+          <h3>Malware</h3>
+          <p>Malicious software including viruses, worms, spyware, and trojans designed to disrupt, damage, or gain unauthorized access to computer systems.</p>
+          <ul class="threat-tips">
+            <li>Install reputable antivirus software</li>
+            <li>Avoid pirated software and media</li>
+            <li>Scan USB drives before use</li>
+            <li>Keep your OS regularly patched</li>
+          </ul>
+        </div>
+
+        <div class="threat-card" id="threat-ransomware">
+          <div class="threat-icon">💰</div>
+          <div class="threat-badge" style="background:rgba(239,68,68,0.25);color:#f87171;border-color:rgba(239,68,68,0.4)">CRITICAL</div>
+          <h3>Ransomware</h3>
+          <p>A type of malware that encrypts the victim's files and demands ransom payment — often in cryptocurrency — in exchange for the decryption key.</p>
+          <ul class="threat-tips">
+            <li>Maintain offline and cloud backups</li>
+            <li>Keep OS and applications updated</li>
+            <li>Never pay the ransom — it doesn't guarantee recovery</li>
+            <li>Disconnect infected devices immediately</li>
+          </ul>
+        </div>
+
+        <div class="threat-card" id="threat-social">
+          <div class="threat-icon">🎭</div>
+          <div class="threat-badge">MEDIUM RISK</div>
+          <h3>Social Engineering</h3>
+          <p>Psychological manipulation that tricks individuals into making security mistakes or giving away sensitive information by exploiting human trust.</p>
+          <ul class="threat-tips">
+            <li>Verify identities before sharing information</li>
+            <li>Be skeptical of urgency and fear tactics</li>
+            <li>Never share passwords verbally or via chat</li>
+            <li>Train employees on awareness regularly</li>
+          </ul>
+        </div>
+
+        <div class="threat-card" id="threat-password">
+          <div class="threat-icon">🔑</div>
+          <div class="threat-badge">HIGH RISK</div>
+          <h3>Password Attacks</h3>
+          <p>Brute force attacks, dictionary attacks, and credential stuffing attempt to gain unauthorized access using leaked, guessed, or systematically tried credentials.</p>
+          <ul class="threat-tips">
+            <li>Use long, complex and unique passwords</li>
+            <li>Enable multi-factor authentication (MFA)</li>
+            <li>Use a password manager</li>
+            <li>Monitor HaveIBeenPwned for breaches</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- CTA -->
+      <div style="text-align:center;margin-top:3rem;">
+        <p style="color:var(--muted);margin-bottom:1rem;">Now that you know the threats — learn how to defend yourself.</p>
+        <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+          <a href="tools.html" class="btn btn-primary">Explore Security Tools</a>
+          <a href="quiz.html" class="btn btn-ghost">Test Your Knowledge →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="logo-text" style="display:flex;align-items:center;gap:8px;font-size:1.2rem;font-weight:700;margin-bottom:0.5rem"><span class="logo-icon">⬡</span>Cyber<span class="accent">Shield</span></div>
+          <p>Educating the digital generation about cyber security — one lesson at a time.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col"><strong>Platform</strong><a href="threats.html">Threat Awareness</a><a href="tools.html">Security Tools</a><a href="password.html">Password Checker</a><a href="quiz.html">Quiz</a></div>
+          <div class="footer-col"><strong>Resources</strong><a href="contact.html">Contact Us</a><a href="#">Privacy Policy</a><a href="#">Terms of Use</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 CyberShield. B.Sc Computer Science Minor Project.</p>
+        <p class="footer-status"><span class="status-dot"></span> All Systems Operational</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

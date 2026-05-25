@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Test your cyber security knowledge with our 10-question interactive quiz. Instant scoring, leaderboard, and expert feedback. CyberShield." />
+  <title>Cyber Security Quiz – CyberShield</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo"><span class="logo-icon">⬡</span><span class="logo-text">Cyber<span class="accent">Shield</span></span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="threats.html" class="nav-link">Threats</a></li>
+        <li><a href="tools.html" class="nav-link">Tools</a></li>
+        <li><a href="password.html" class="nav-link">Password</a></li>
+        <li><a href="quiz.html" class="nav-link">Quiz</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero-breadcrumb"><a href="index.html">Home</a> / Quiz</div>
+      <div class="page-tag">MODULE 05</div>
+      <h1 class="page-hero-title">Cyber Security <span class="gradient-text">Quiz</span></h1>
+      <p class="page-hero-desc">10 multiple-choice questions. Instant scoring and explanations. Your score is saved to the global leaderboard.</p>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section class="section" id="quiz">
+    <div class="container">
+      <div class="quiz-wrap">
+
+        <!-- Intro -->
+        <div class="quiz-intro" id="quiz-intro">
+          <div class="quiz-intro-icon">🧠</div>
+          <h3>Ready to Test Your Knowledge?</h3>
+          <p>10 questions covering phishing, malware, passwords, and general cyber hygiene. Takes about 3 minutes.</p>
+          <div style="display:flex;flex-direction:column;gap:0.6rem;margin-bottom:1.5rem;margin-top:1rem;font-size:0.85rem;color:var(--muted);">
+            <div>✅ Instant right/wrong feedback per question</div>
+            <div>📊 Score saved to the global leaderboard</div>
+            <div>🏆 Graded: Beginner → Expert</div>
+          </div>
+          <button class="btn btn-primary" id="start-quiz-btn">Start Quiz</button>
+        </div>
+
+        <!-- Quiz Panel -->
+        <div class="quiz-panel hidden" id="quiz-panel">
+          <div class="quiz-header">
+            <div class="quiz-progress-text">Question <span id="q-current">1</span> of <span id="q-total">10</span></div>
+            <div class="quiz-progress-bar"><div class="quiz-progress-fill" id="quiz-progress-fill"></div></div>
+          </div>
+          <div class="quiz-question-card">
+            <p class="quiz-question" id="quiz-question">Loading question…</p>
+            <div class="quiz-options" id="quiz-options"></div>
+            <div class="quiz-feedback hidden" id="quiz-feedback"></div>
+            <button class="btn btn-primary quiz-next-btn hidden" id="quiz-next-btn">Next →</button>
+          </div>
+        </div>
+
+        <!-- Results -->
+        <div class="quiz-result hidden" id="quiz-result">
+          <div class="result-score-ring">
+            <svg viewBox="0 0 120 120" class="ring-svg">
+              <circle cx="60" cy="60" r="50" class="ring-bg"/>
+              <circle cx="60" cy="60" r="50" class="ring-fill" id="ring-fill"/>
+            </svg>
+            <div class="ring-score">
+              <span id="score-display">0</span>
+              <span class="ring-total">/ 10</span>
+            </div>
+          </div>
+          <div class="result-grade" id="result-grade">—</div>
+          <p class="result-message" id="result-message">—</p>
+          <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:0.5rem;">
+            <button class="btn btn-primary" id="retry-quiz-btn">Retake Quiz</button>
+            <a href="threats.html" class="btn btn-ghost">Review Threats →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="logo-text" style="display:flex;align-items:center;gap:8px;font-size:1.2rem;font-weight:700;margin-bottom:0.5rem"><span class="logo-icon">⬡</span>Cyber<span class="accent">Shield</span></div>
+          <p>Educating the digital generation about cyber security — one lesson at a time.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col"><strong>Platform</strong><a href="threats.html">Threat Awareness</a><a href="tools.html">Security Tools</a><a href="password.html">Password Checker</a><a href="quiz.html">Quiz</a></div>
+          <div class="footer-col"><strong>Resources</strong><a href="contact.html">Contact Us</a><a href="#">Privacy Policy</a><a href="#">Terms of Use</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 CyberShield. B.Sc Computer Science Minor Project.</p>
+        <p class="footer-status"><span class="status-dot"></span> All Systems Operational</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

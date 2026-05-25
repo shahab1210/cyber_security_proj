@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Essential cyber security tools – antivirus, VPN, password managers, firewalls, and browser protection extensions. CyberShield tools directory." />
+  <title>Security Tools – CyberShield</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo"><span class="logo-icon">⬡</span><span class="logo-text">Cyber<span class="accent">Shield</span></span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="threats.html" class="nav-link">Threats</a></li>
+        <li><a href="tools.html" class="nav-link">Tools</a></li>
+        <li><a href="password.html" class="nav-link">Password</a></li>
+        <li><a href="quiz.html" class="nav-link">Quiz</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero-breadcrumb"><a href="index.html">Home</a> / Security Tools</div>
+      <div class="page-tag">MODULE 03</div>
+      <h1 class="page-hero-title">Security <span class="gradient-text">Tools</span> Directory</h1>
+      <p class="page-hero-desc">Essential tools every digital citizen should have in their security arsenal. Curated, tested, and categorized.</p>
+    </div>
+  </section>
+
+  <!-- FILTER BAR -->
+  <section class="section" id="tools">
+    <div class="container">
+
+      <div class="filter-bar" id="filter-bar" style="display:flex;gap:0.6rem;flex-wrap:wrap;margin-bottom:2rem;">
+        <button class="filter-btn active" data-filter="all" onclick="filterTools(this,'all')">All Tools</button>
+        <button class="filter-btn" data-filter="antivirus" onclick="filterTools(this,'antivirus')">🛡️ Antivirus</button>
+        <button class="filter-btn" data-filter="vpn" onclick="filterTools(this,'vpn')">🌐 VPN</button>
+        <button class="filter-btn" data-filter="password-manager" onclick="filterTools(this,'password-manager')">🔐 Password Mgr</button>
+        <button class="filter-btn" data-filter="firewall" onclick="filterTools(this,'firewall')">🔥 Firewall</button>
+        <button class="filter-btn" data-filter="browser-protection" onclick="filterTools(this,'browser-protection')">🌍 Browser</button>
+      </div>
+
+      <div class="tools-grid" id="tools-grid">
+        <!-- Antivirus -->
+        <div class="tool-card" data-category="antivirus" id="tool-defender">
+          <div class="tool-icon-wrap"><span class="tool-icon">🛡️</span></div>
+          <div class="tool-info">
+            <h3>Windows Defender</h3>
+            <p>Built-in antivirus for Windows. Real-time protection against viruses, malware, spyware, and ransomware — at zero cost.</p>
+            <div class="tool-tags"><span class="tag">antivirus</span><span class="tag">Windows</span><span class="tag free-tag">Free</span></div>
+          </div>
+        </div>
+        <div class="tool-card" data-category="antivirus" id="tool-malwarebytes">
+          <div class="tool-icon-wrap"><span class="tool-icon">🦠</span></div>
+          <div class="tool-info">
+            <h3>Malwarebytes</h3>
+            <p>Advanced malware scanner that detects threats missed by traditional antivirus. Great as a secondary scanner.</p>
+            <div class="tool-tags"><span class="tag">antivirus</span><span class="tag">Cross-platform</span><span class="tag free-tag">Free Tier</span></div>
+          </div>
+        </div>
+        <div class="tool-card" data-category="antivirus" id="tool-bitdefender">
+          <div class="tool-icon-wrap"><span class="tool-icon">🔰</span></div>
+          <div class="tool-info">
+            <h3>Bitdefender</h3>
+            <p>Award-winning antivirus with multi-layer ransomware protection, advanced threat defense, and privacy tools.</p>
+            <div class="tool-tags"><span class="tag">antivirus</span><span class="tag">Cross-platform</span><span class="tag">Premium</span></div>
+          </div>
+        </div>
+        <!-- VPN -->
+        <div class="tool-card" data-category="vpn" id="tool-proton">
+          <div class="tool-icon-wrap"><span class="tool-icon">🌐</span></div>
+          <div class="tool-info">
+            <h3>ProtonVPN</h3>
+            <p>Open-source VPN with a strict no-logs policy. Based in Switzerland, offers unlimited bandwidth on the free plan.</p>
+            <div class="tool-tags"><span class="tag">vpn</span><span class="tag">Open-source</span><span class="tag free-tag">Free Tier</span></div>
+          </div>
+        </div>
+        <div class="tool-card" data-category="vpn" id="tool-nordvpn">
+          <div class="tool-icon-wrap"><span class="tool-icon">⚡</span></div>
+          <div class="tool-info">
+            <h3>NordVPN</h3>
+            <p>Fast, secure VPN with 5400+ servers in 60 countries. Includes CyberSec ad/malware blocking and Double VPN.</p>
+            <div class="tool-tags"><span class="tag">vpn</span><span class="tag">5400+ Servers</span><span class="tag">Premium</span></div>
+          </div>
+        </div>
+        <!-- Password Managers -->
+        <div class="tool-card" data-category="password-manager" id="tool-bitwarden">
+          <div class="tool-icon-wrap"><span class="tool-icon">🔐</span></div>
+          <div class="tool-info">
+            <h3>Bitwarden</h3>
+            <p>Open-source password manager. Store unlimited passwords across unlimited devices — completely free forever.</p>
+            <div class="tool-tags"><span class="tag">password-manager</span><span class="tag">Open-source</span><span class="tag free-tag">Free</span></div>
+          </div>
+        </div>
+        <div class="tool-card" data-category="password-manager" id="tool-1password">
+          <div class="tool-icon-wrap"><span class="tool-icon">🗝️</span></div>
+          <div class="tool-info">
+            <h3>1Password</h3>
+            <p>Premium password manager with Travel Mode, Watchtower security alerts, and seamless cross-device sync.</p>
+            <div class="tool-tags"><span class="tag">password-manager</span><span class="tag">Travel Mode</span><span class="tag">Premium</span></div>
+          </div>
+        </div>
+        <div class="tool-card" data-category="password-manager" id="tool-keepass">
+          <div class="tool-icon-wrap"><span class="tool-icon">📦</span></div>
+          <div class="tool-info">
+            <h3>KeePassXC</h3>
+            <p>Free, open-source, fully offline password manager. Your database stays local — no cloud unless you configure it.</p>
+            <div class="tool-tags"><span class="tag">password-manager</span><span class="tag">Offline</span><span class="tag free-tag">Free</span></div>
+          </div>
+        </div>
+        <!-- Firewall -->
+        <div class="tool-card" data-category="firewall" id="tool-pfsense">
+          <div class="tool-icon-wrap"><span class="tool-icon">🔥</span></div>
+          <div class="tool-info">
+            <h3>pfSense</h3>
+            <p>Open-source firewall and router platform based on FreeBSD. Highly configurable for home labs and enterprise use.</p>
+            <div class="tool-tags"><span class="tag">firewall</span><span class="tag">Open-source</span><span class="tag free-tag">Free</span></div>
+          </div>
+        </div>
+        <div class="tool-card" data-category="firewall" id="tool-littlesnitch">
+          <div class="tool-icon-wrap"><span class="tool-icon">👁️</span></div>
+          <div class="tool-info">
+            <h3>Little Snitch</h3>
+            <p>macOS application firewall that monitors and controls outgoing network connections from any application.</p>
+            <div class="tool-tags"><span class="tag">firewall</span><span class="tag">macOS</span><span class="tag">Premium</span></div>
+          </div>
+        </div>
+        <!-- Browser Protection -->
+        <div class="tool-card" data-category="browser-protection" id="tool-ublock">
+          <div class="tool-icon-wrap"><span class="tool-icon">🌍</span></div>
+          <div class="tool-info">
+            <h3>uBlock Origin</h3>
+            <p>Wide-spectrum content blocker. Blocks ads, trackers, and malware domains with minimal memory footprint.</p>
+            <div class="tool-tags"><span class="tag">browser</span><span class="tag">Open-source</span><span class="tag free-tag">Free</span></div>
+          </div>
+        </div>
+        <div class="tool-card" data-category="browser-protection" id="tool-privacybadger">
+          <div class="tool-icon-wrap"><span class="tool-icon">🦡</span></div>
+          <div class="tool-info">
+            <h3>Privacy Badger</h3>
+            <p>EFF browser extension that automatically learns to block invisible trackers based on behavior analysis.</p>
+            <div class="tool-tags"><span class="tag">browser</span><span class="tag">EFF</span><span class="tag free-tag">Free</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="logo-text" style="display:flex;align-items:center;gap:8px;font-size:1.2rem;font-weight:700;margin-bottom:0.5rem"><span class="logo-icon">⬡</span>Cyber<span class="accent">Shield</span></div>
+          <p>Educating the digital generation about cyber security — one lesson at a time.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col"><strong>Platform</strong><a href="threats.html">Threat Awareness</a><a href="tools.html">Security Tools</a><a href="password.html">Password Checker</a><a href="quiz.html">Quiz</a></div>
+          <div class="footer-col"><strong>Resources</strong><a href="contact.html">Contact Us</a><a href="#">Privacy Policy</a><a href="#">Terms of Use</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 CyberShield. B.Sc Computer Science Minor Project.</p>
+        <p class="footer-status"><span class="status-dot"></span> All Systems Operational</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Filter tools by category
+    function filterTools(btn, category) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.tool-card').forEach(card => {
+        const match = category === 'all' || card.dataset.category === category;
+        card.style.display = match ? 'flex' : 'none';
+      });
+    }
+  </script>
+</body>
+</html>

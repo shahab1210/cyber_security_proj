@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CyberShield – Your gateway to cyber security awareness, tools, quizzes, and password strength checking." />
+  <title>CyberShield – Cyber Security Awareness Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo"><span class="logo-icon">⬡</span><span class="logo-text">Cyber<span class="accent">Shield</span></span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="threats.html" class="nav-link">Threats</a></li>
+        <li><a href="tools.html" class="nav-link">Tools</a></li>
+        <li><a href="password.html" class="nav-link">Password</a></li>
+        <li><a href="quiz.html" class="nav-link">Quiz</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <canvas id="matrix-canvas"></canvas>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge"><span class="badge-dot"></span><span id="api-status-text">Live Threat Monitoring Active</span></div>
+      <h1 class="hero-title">Stay One Step Ahead of<br/><span class="gradient-text">Cyber Threats</span></h1>
+      <p class="hero-desc">Learn, test, and protect yourself with our interactive cyber security awareness platform. Real knowledge. Real tools. Real protection.</p>
+      <div class="hero-actions">
+        <a href="threats.html" class="btn btn-primary" id="hero-explore-btn">Explore Threats</a>
+        <a href="quiz.html" class="btn btn-ghost" id="hero-quiz-btn">Take the Quiz →</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item"><span class="stat-num">5+</span><span class="stat-label">Threat Types</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat-item"><span class="stat-num">12+</span><span class="stat-label">Security Tools</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat-item"><span class="stat-num">10</span><span class="stat-label">Quiz Questions</span></div>
+      </div>
+    </div>
+    <div class="hero-clock-wrap">
+      <div class="clock-card">
+        <div class="clock-label">CURRENT TIME</div>
+        <div class="clock-time" id="clock-display">--:--:--</div>
+        <div class="clock-date" id="clock-date">---</div>
+      </div>
+    </div>
+    <div class="scroll-indicator"><span>Scroll</span><div class="scroll-line"></div></div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>🔒 Use strong, unique passwords</span><span>🛡️ Enable two-factor authentication</span><span>⚠️ Never click suspicious links</span><span>🔄 Keep software updated regularly</span><span>🌐 Use a VPN on public Wi-Fi</span><span>📧 Verify email senders before replying</span><span>💾 Back up your data frequently</span><span>🔐 Use a password manager</span><span>🚫 Avoid downloading from unknown sources</span><span>👁️ Monitor your accounts for suspicious activity</span>
+      <span>🔒 Use strong, unique passwords</span><span>🛡️ Enable two-factor authentication</span><span>⚠️ Never click suspicious links</span><span>🔄 Keep software updated regularly</span><span>🌐 Use a VPN on public Wi-Fi</span><span>📧 Verify email senders before replying</span>
+    </div>
+  </div>
+
+  <!-- FEATURES GRID -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">PLATFORM</div>
+        <h2 class="section-title">Everything You Need to <span class="accent">Stay Safe</span></h2>
+        <p class="section-desc">Six comprehensive modules covering every aspect of personal cyber security.</p>
+      </div>
+      <div class="features-grid">
+        <a href="threats.html" class="feature-card" id="feat-threats">
+          <span class="feature-icon">⚠️</span>
+          <h3>Threat Awareness</h3>
+          <p>Deep dives into phishing, malware, ransomware, social engineering, and password attacks.</p>
+          <span class="feature-link">Explore Threats →</span>
+        </a>
+        <a href="tools.html" class="feature-card" id="feat-tools">
+          <span class="feature-icon">🛠️</span>
+          <h3>Security Tools</h3>
+          <p>Discover 12+ essential tools — antivirus, VPN, password managers, firewalls, and browser extensions.</p>
+          <span class="feature-link">View Tools →</span>
+        </a>
+        <a href="password.html" class="feature-card" id="feat-password">
+          <span class="feature-icon">🔐</span>
+          <h3>Password Checker</h3>
+          <p>Test your password strength in real-time with instant feedback and estimated crack time.</p>
+          <span class="feature-link">Check Password →</span>
+        </a>
+        <a href="quiz.html" class="feature-card" id="feat-quiz">
+          <span class="feature-icon">🧠</span>
+          <h3>Security Quiz</h3>
+          <p>10 questions covering key cyber threats. Test your knowledge and climb the leaderboard.</p>
+          <span class="feature-link">Start Quiz →</span>
+        </a>
+        <a href="contact.html" class="feature-card" id="feat-contact">
+          <span class="feature-icon">📬</span>
+          <h3>Feedback & Contact</h3>
+          <p>Report threats, ask security questions, or share your feedback with our team.</p>
+          <span class="feature-link">Get in Touch →</span>
+        </a>
+      </div>
+
+      <div class="home-stats">
+        <div class="home-stat-card"><span class="home-stat-num">5</span><span class="home-stat-label">Threat Categories</span></div>
+        <div class="home-stat-card"><span class="home-stat-num">12</span><span class="home-stat-label">Security Tools Listed</span></div>
+        <div class="home-stat-card"><span class="home-stat-num">100%</span><span class="home-stat-label">Free to Use</span></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="logo-text" style="display:flex;align-items:center;gap:8px;font-size:1.2rem;font-weight:700;margin-bottom:0.5rem"><span class="logo-icon">⬡</span>Cyber<span class="accent">Shield</span></div>
+          <p>Educating the digital generation about cyber security — one lesson at a time.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col"><strong>Platform</strong><a href="threats.html">Threat Awareness</a><a href="tools.html">Security Tools</a><a href="password.html">Password Checker</a><a href="quiz.html">Quiz</a></div>
+          <div class="footer-col"><strong>Resources</strong><a href="contact.html">Contact Us</a><a href="#">Privacy Policy</a><a href="#">Terms of Use</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 CyberShield. B.Sc Computer Science Minor Project.</p>
+        <p class="footer-status"><span class="status-dot"></span> All Systems Operational</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact CyberShield – report a cyber threat, ask a security question, or send general feedback. We read every message." />
+  <title>Contact & Feedback – CyberShield</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo"><span class="logo-icon">⬡</span><span class="logo-text">Cyber<span class="accent">Shield</span></span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="threats.html" class="nav-link">Threats</a></li>
+        <li><a href="tools.html" class="nav-link">Tools</a></li>
+        <li><a href="password.html" class="nav-link">Password</a></li>
+        <li><a href="quiz.html" class="nav-link">Quiz</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero-breadcrumb"><a href="index.html">Home</a> / Contact</div>
+      <div class="page-tag">MODULE 06</div>
+      <h1 class="page-hero-title">Feedback <span class="gradient-text">&amp;</span> Contact</h1>
+      <p class="page-hero-desc">Share your thoughts, report a cyber threat, or ask a security question. Your message is saved to our database.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="contact-wrap">
+
+        <!-- Form -->
+        <div class="contact-form-card" id="contact-form-card">
+          <form id="feedback-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Full Name</label>
+                <input type="text" id="contact-name" placeholder="John Doe" required />
+                <span class="form-error" id="err-name"></span>
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Email Address</label>
+                <input type="email" id="contact-email" placeholder="you@example.com" required />
+                <span class="form-error" id="err-email"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Subject</label>
+              <select id="contact-subject">
+                <option value="">Select a topic…</option>
+                <option value="feedback">General Feedback</option>
+                <option value="threat">Report a Threat</option>
+                <option value="question">Security Question</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" placeholder="Describe your feedback or question…" rows="5" required></textarea>
+              <span class="form-error" id="err-message"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submit-feedback-btn">Send Message</button>
+          </form>
+          <div class="form-success hidden" id="form-success">
+            <span class="success-icon">✅</span>
+            <h3>Message Sent!</h3>
+            <p>Thank you for your feedback. It has been saved to our database and we'll respond shortly.</p>
+            <button class="btn btn-ghost" id="reset-form-btn">Send Another</button>
+          </div>
+        </div>
+
+        <!-- Info Panel -->
+        <div class="contact-info-panel">
+          <h3>Quick Security Tips</h3>
+          <div class="info-list">
+            <div class="info-item">
+              <span class="info-icon">📧</span>
+              <div><strong>Report Phishing</strong><p>Forward suspicious emails to phishing@cybershield.in</p></div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">🚨</span>
+              <div><strong>Incident Response</strong><p>For active breaches, contact your local CERT organization immediately</p></div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">🤝</span>
+              <div><strong>Community</strong><p>Join our security awareness community for regular updates and alerts</p></div>
+            </div>
+          </div>
+          <div class="tech-stack-card" style="margin-top:1.5rem;">
+            <div class="tech-title">Built With</div>
+            <div class="tech-items">
+              <span class="tech-badge">HTML5</span><span class="tech-badge">CSS3</span><span class="tech-badge">JavaScript</span><span class="tech-badge">Node.js</span><span class="tech-badge">Express.js</span><span class="tech-badge">MongoDB Atlas</span>
+            </div>
+          </div>
+          <div style="margin-top:1.5rem;display:flex;gap:0.75rem;flex-wrap:wrap;">
+            <a href="quiz.html" class="btn btn-ghost" style="flex:1;justify-content:center;">🧠 Take the Quiz</a>
+            <a href="threats.html" class="btn btn-ghost" style="flex:1;justify-content:center;">⚠️ Learn Threats</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="logo-text" style="display:flex;align-items:center;gap:8px;font-size:1.2rem;font-weight:700;margin-bottom:0.5rem"><span class="logo-icon">⬡</span>Cyber<span class="accent">Shield</span></div>
+          <p>Educating the digital generation about cyber security — one lesson at a time.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col"><strong>Platform</strong><a href="threats.html">Threat Awareness</a><a href="tools.html">Security Tools</a><a href="password.html">Password Checker</a><a href="quiz.html">Quiz</a></div>
+          <div class="footer-col"><strong>Resources</strong><a href="contact.html">Contact Us</a><a href="#">Privacy Policy</a><a href="#">Terms of Use</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 CyberShield. B.Sc Computer Science Minor Project.</p>
+        <p class="footer-status"><span class="status-dot"></span> All Systems Operational</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
